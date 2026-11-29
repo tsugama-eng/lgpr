@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "11/27/2026",
+  "lastUpdate": "11/29/2026",
   "members": [
     {
       "name_en": "Daisuke Tsugama",
@@ -4974,6 +4974,13 @@
       "pic": "img/lgpr.png"
     },
     {
+      "item": "Admin Utilities",
+      "category": "Tools & Platforms",
+      "description": "A collection of CLI and browser-based tools for everyday administrative tasks / 日常業務効率化のためのコマンド・ブラウザツール群",
+      "link": "https://tsugama-eng.github.io/admin-utilities/",
+      "pic": "img/om_admin.jpg"
+    },
+    {
       "item": "COW-ROC",
       "category": "Tools & Platforms",
       "description": "Browser application for codon weight-based codon optimization and Ribo-seq-weighted cumulative codon frequencies in model species / コドン重みモデルを用いたコドン最適化とモデル生物におけるリボソーム占有領域内コドン頻度のブラウジング用ブラウザアプリ",
@@ -4984,7 +4991,7 @@
       "item": "Tsugama's GitHub Repositories",
       "category": "Tools & Platforms",
       "description": "For source code of the above tools and others",
-      "link": "https://github.com/tsugama-eng",
+      "link": "https://github.com/tsugama-eng?tab=repositories",
       "pic": "img/tsugama_cow.png"
     },
     {
@@ -5062,7 +5069,7 @@
       "id": "owl",
       "title": "OWL Tools for NGS<br>OWLでNGS",
       "summary": "Completing NGS data analyses on a web browser / NGSデータ解析をウェブブラウザで完結させる",
-      "body_ja": "次世代シーケンシング (next-generation sequencing、NGS) は大量のゲノム・遺伝子配列データを取得する技術であり、大きな応用可能性を有するものの、その解析は「誰もができる」ものではありません。これは、NGSデータ解析ツールの多くが、多くの計算資源を使うことを前提としたコマンドラインインターフェース (CLI) を採用していることによります。グラフィカルユーザーインターフェース (GUI) によるNGSデータ解析プラットフォームも提供されているものの、これはサーバーでCLIを動かすというシステムによるため、ユーザーはデータをサーバーに送信し、サーバーが解析を行うまで順番待ち (queueing) を行う必要があります。これはデータの機密性保持と高速解析とは相容れないものです。\nこの問題を解決するため、私達は、NGSデータ解析用のウェブブラウザアプリケーション群「KINGS-OWL (Kaleidoscopically Integrated NGS Suite On the Web (Lite)」の開発を進めています。「計算量が少ないCLIツールはそのままブラウザ言語 (JavaScript) に移植する」「計算量が多いCLIツールについては計算量削減の可能性を検証し、可能ならそれを実現する」「新たな軽量・高速アルゴリズムを実装する」「複数ツールを統合したインターフェースを作る」という多角的なアプローチを採用しています。開発は、AI援用によるコード生成と、これまでの実験データに基づく検証・デバッギングを繰り返すことにより進めています。「ウェット研究者視点」を反映させ、ウェット実験による証明へとつながる、新たな発見の種（シーズ）を見つけ出し、仮説構築を強く支援できるようなツールにしたいと考えています。",
+      "body_ja": "次世代シーケンシング (next-generation sequencing、NGS) は大量のゲノム・遺伝子配列データを取得する技術であり、大きな応用可能性を有するものの、その解析は「誰もができる」ものではありません。これは、NGSデータ解析ツールの多くが、多くの計算資源を使うことを前提としたコマンドラインインターフェース (CLI) を採用していることによります。グラフィカルユーザーインターフェース (GUI) によるNGSデータ解析プラットフォームも提供されているものの、これはサーバーでCLIを動かすというシステムによるため、ユーザーはデータをサーバーに送信し、サーバーが解析を行うまで順番待ち (queueing) を行う必要があります。これはデータの機密性保持と高速解析とは相容れないものです。\nこの問題を解決するため、私達は、NGSデータ解析用のウェブブラウザアプリケーション群「KINGS-OWL (Kaleidoscopically Integrated NGS Suite On the Web (Lite)」の開発を進めています。「計算量が少ないCLIツールはそのままブラウザ言語 (JavaScript) に移植する」「計算量が多いCLIツールについては計算量削減を試みる」「新たな軽量・高速アルゴリズムを実装する」「複数ツールを統合したインターフェースを作る」という多角的なアプローチを採用しています。開発は、AI援用によるコード生成と、これまでの実験データに基づく検証・デバッギングを繰り返すことにより進めています。「ウェット研究者視点」を反映させ、ウェット実験による証明へとつながる、新たな発見の種（シーズ）を見つけ出し、仮説構築を強く支援できるようなツールにしたいと考えています。",
       "body_en": "Next-generation sequencing (NGS) is a powerful technology capable of acquiring massive amounts of genomic and genetic sequence data. While it holds immense potential, analyzing this data is far from being something \"anyone can easily do.\" This difficulty arises because most NGS data analysis tools utilize command line interfaces (CLIs) that rely on massive computing resources. While some graphical user interface (GUI) platforms do exist, they typically run CLIs on a central server. This forces users to upload their data and wait in a queue until the server processes it—a system that fundamentally compromises both data privacy and processing speed.\nTo shatter this barrier, we are developing the \"KINGS-OWL (Kaleidoscapically Integrated NGS Suite On the Web (Lite))\", a suite of web-browser applications dedicated to NGS data analysis. We are tackling this challenge through a multi-faceted approach:\n• Porting lightweight CLI tools directly into browser-native languages (JavaScript).\n• Optimizing heavy CLI tools to reduce computational loads for seamless browser execution.\n• Implementing entirely new, lightweight, and fast algorithms.\n• Creating unified interfaces that seamlessly integrate multiple tools.\nOur development moves at a fast pace by combining AI-assisted code generation with validation and debugging based on our accumulated experimental data. Designed from a \"genuine wet-lab researcher’s perspective\" our ultimate goal is to craft tools that robustly accelerate hypothesis generation and uncover the seeds of discoveries that can be proven by wet experiments.",
       "pic_thumb": "img/owl_thumb.jpg",
       "pic_main": "img/owl_thumb.jpg",
@@ -5170,7 +5177,7 @@
       "category": "Visitor",
       "title": "Sakura Science Program 2026 / さくらサイエンスプログラム2026",
       "summary": "Participated in the Sakura Science Program 2026 to interact with invited overseas young scientists / さくらサイエンスプログラム2026に参加し、招へいされた海外の若手研究者と交流しました",
-      "body_ja": "アジアセンターを中心とする農学生命科学研究科のメンバーと共に、科学技術振興機構 (JST) が支援するさくらサイエンスプログラム「生物生産環境の保全と修復に資する生物資源の評価・利活用技術の実践研修」 (11/17-24) に参加し、5か国・9機関から招へいした12名の学生・若手研究者と交流しました。今年は代表を務めたこともあり、楽しく有意義な交流活動を安全に進められると良いという思いが強く、無事に日本でのプログラムが終了して安心しています。1・2日目と8・9日目は「共通研修」ということで、日本における生物資源の分析・活用例を紹介しました。1日目は生物資源利用の方法論を概説すると共に招へい者の専門・研究内容を確認しました。2日目は田無キャンパスの生態調和農学機構と田無演習林において、植物工場、ドローン等の利用法、樹木の研究手技を紹介しました。8・9日目は富士癒しの森研究所において森林管理・研究技術と、それらの地域コミュニティとの関わりについて照会しました。3~7日目は「選択研修」ということで、招へい者はいずれかの受入研究者の研究室において活動し、自身の興味・専門に合った具体的な技術を習得すると共に、将来の交流・研究活動への展開の可能性を探りました。当研究室ではタミル・ナードゥ農業大学のM. T. Andrew Peter Leon博士を迎え、AI援用プログラミング、高速ルシフェラーゼアッセイ、新規ゲノム編集ツールを用いた実験などを一緒に実施しました。「いずれも新鮮な経験であり、AI援用プログラミングは帰国後も活用したい」と言っていただけて良かったと考えています。技術の普及や国際連携推進のため、引き続きこのような招へいプログラムを実施していけたらよいと考えています。",
+      "body_ja": "アジアセンターを中心とする農学生命科学研究科のメンバーと共に、科学技術振興機構 (JST) が支援するさくらサイエンスプログラム「生物生産環境の保全と修復に資する生物資源の評価・利活用技術の実践研修」 (11/17-24) に参加し、5か国・9機関から招へいした12名の学生・若手研究者と交流しました。今年は代表を務めたこともあり、楽しく有意義な交流活動を安全に進められると良いという思いが強く、無事に日本でのプログラムが終了して安心しています。1・2日目と8・9日目は「共通研修」ということで、日本における生物資源の分析・活用例を紹介しました。1日目は生物資源利用の方法論を概説すると共に招へい者の専門・研究内容を確認しました。2日目は田無キャンパスの生態調和農学機構と田無演習林において、植物工場、ドローン等の利用法、樹木の研究手技を紹介しました。8・9日目は富士癒しの森研究所において森林管理・研究技術と、それらの地域コミュニティとの関わりについて紹介しました。3~7日目は「選択研修」ということで、招へい者はいずれかの受入研究者の研究室において活動し、自身の興味・専門に合った具体的な技術を習得すると共に、将来の交流・研究活動への展開の可能性を探りました。当研究室ではタミル・ナードゥ農業大学のM. T. Andrew Peter Leon博士を迎え、AI援用プログラミング、高速ルシフェラーゼアッセイ、新規ゲノム編集ツールを用いた実験などを一緒に実施しました。「いずれも新鮮な経験であり、AI援用プログラミングは帰国後も活用したい」と言っていただけて良かったと考えています。技術の普及や国際連携推進のため、引き続きこのような招へいプログラムを実施していけたらよいと考えています。",
       "body_en": "With other members from the Graduate School of Agricultural and Life Sciences, centered around ARC-BRES, we participated in the Sakura Science Program, supported by the Japan Science and Technology Agency (JST), titled \"Practical Training on Evaluation and Utilization Technologies of Bioresources Contributing to the Conservation and Restoration of Bioproduction Environments\" (November 17–24). Through this program, we interacted with 12 students and young researchers invited from 9 institutions across 5 countries. As I served as the program representative this year, I felt a particularly strong desire to carry out these enjoyable and meaningful exchange activities safely, and we are relieved that the program in Japan concluded without incident. On Days 1, 2, 8, and 9, we held \"joint training\" sessions to introduce examples of how bioresources are analyzed and utilized in Japan. On Day 1, we gave an overview of methodologies for utilizing bioresources and confirmed the specialties and research topics of the invited participants. On Day 2, at the Institute for Sustainable Agro-ecosystem Services (ISAS) and the Tanashi Forest on the Tanashi Campus, we introduced plant factories, the utilization of drones and related technologies, and tree research techniques. On Days 8 and 9, at the Fuji Iyashinomori Woodland Study Center, we introduced forest management and research techniques, as well as their connections with local communities. On Days 3 through 7, as \"elective training,\" the invited participants conducted activities in the laboratories of their respective host researchers, where they learned specific techniques tailored to their interests and specialties while exploring possibilities for future exchange and research collaborations. In our laboratory, we welcomed Dr. M. T. Andrew Peter Leon from Tamil Nadu Agricultural University and conducted experiments together using AI-assisted programming, high-speed luciferase assays, and novel genome-editing tools. It was great to hear him say that all of these were fresh experiences and that he hopes to utilize AI-assisted programming even after returning home. To further disseminate these technologies and promote international collaboration, we hope to continue hosting invitation programs like this in the future.",
       "pic_thumb": "img/sakura2026_thumb.jpg",
       "pic_main": "img/sakura2026_thumb.jpg",
