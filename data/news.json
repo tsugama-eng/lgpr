@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "11/29/2026",
+  "lastUpdate": "12/01/2026",
   "news": [
     {
       "id": "2026-12-01-Paper-1",
@@ -10,6 +10,16 @@
       "body_ja": "以下の論文が公開されました。<br><strong>SABE-OWL: sequence analysis batch engine on the web (Lite)</strong><br><span style=\"color: #444;\">Daisuke Tsugama</span><br><span style=\"color: #666; font-style: italic;\">SoftwareX</span> Vol. 36, pp. 103092-103092 (2026). DOI: <a href=\"https://doi.org/10.1016/j.softx.2026.103092\" target=\"_blank\">10.1016/j.softx.2026.103092</a>",
       "body_en": "The following paper has been published!<br><strong>SABE-OWL: sequence analysis batch engine on the web (Lite)</strong><br><span style=\"color: #444;\">Daisuke Tsugama</span><br><span style=\"color: #666; font-style: italic;\">SoftwareX</span> Vol. 36, pp. 103092-103092 (2026). DOI: <a href=\"https://doi.org/10.1016/j.softx.2026.103092\" target=\"_blank\">10.1016/j.softx.2026.103092</a>",
       "news_pic": ""
+    },
+    {
+      "id": "2026-11-30-Highlight",
+      "date": "2026-11-30",
+      "category": "Highlight",
+      "title": "Trigger Set for Automated Website & Social Media Publishing / 自動HP更新・SNS投稿システム運用開始",
+      "summary": "Time triger has been set for our new automated website and social media publishing system / 新HP更新・SNS投稿システムにタイムトリガーをセットして本格的な自動更新・投稿の運用を開始しました",
+      "body_ja": "情報発信は重要だと思うがこまめにできない、、ということで気合いを入れて新HPシステムを作りました。AIと相談・デバッグしているうちに、やりたいこと・できそうなことが広がり、今のような広報アプリのような形になりました。いよいよタイムトリガーを設置して自動更新・自動投稿の運用を開始します。SNS投稿システムからは既に不安定さ・脆弱さが漂っていますが。。フォロワーが少ないというのはまた別の問題。。。",
+      "body_en": "While we recognize the importance of sharing updates regularly, keeping up with it manually was impossible. We therefore rolled up our sleeves and built a new website system. Brainstorming and debugging with AI increased the list of things we could realize, eventually turning the system into a laboratory PR app. We have finally set the time trigger to launch automated website updates and social media posting, though the social media posting module already gives off a slight aura of instability and fragility... Having very few followers is a separate issue altogether...",
+      "news_pic": "lgpr_system.png"
     },
     {
       "id": "2026-11-25-Paper-1",
