@@ -810,7 +810,7 @@
            <!-- 3. Definition of Internal Applicants -->
            <h3 style="font-size: 1.25em; padding-bottom: 5px; margin-bottom: 12px;">Definition of Internal Applicants</h3>
            <p>Internal applicants refer to third-year undergraduate students enrolled in:</p>
-           <ul style="margin-bottom: 15px; padding-left: 22px; font-size: 0.8em;">
+           <ul style="margin-bottom: 15px; padding-left: 22px;">
              <li>Major in Applied Biology (農業生物学専修)</li>
              <li>Major in International Sustainable Agriculture Development (国際開発農学専修)</li>
            </ul>
@@ -821,10 +821,31 @@
            <!-- 4. Suggested AI Prompt -->
            <h3 style="font-size: 1.25em; padding-bottom: 5px; margin-bottom: 12px;">Suggested AI Prompt</h3>
            <p>The following prompt may help identify funding opportunities and prepare an application:</p>
-           <blockquote style="background: #f1f9f5; border-left: 4px solid #2C6B37; border-top: 1px solid #e2e8f0; border-right: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0; padding: 14px 16px; margin: 12px 0; border-radius: 0 6px 6px 0; font-family: monospace, sans-serif; font-size: 0.95em; color: #2d3748;">
-             I am interested in joining the Tsugama Laboratory at the University of Tokyo. My background is [describe your background]. Please identify scholarship, fellowship, or grant opportunities for which I may be eligible. Recommend the most suitable option and help me prepare a competitive application and research proposal based on its official guidelines.
-           </blockquote>
-     
+           
+           <div style="position: relative; margin: 12px 0;">
+             <button type="button" onclick="copyAiPrompt(this)" style="position: absolute; top: 8px; right: 8px; background: #2C6B37; color: #fff; border: none; border-radius: 4px; padding: 5px 10px; font-size: 0.8em; cursor: pointer; font-weight: bold; box-shadow: 0 1px 2px rgba(0,0,0,0.1);">
+               Copy Prompt
+             </button>
+             <blockquote id="ai-prompt-text" style="background: #f1f9f5; border-left: 4px solid #2C6B37; border-top: 1px solid #e2e8f0; border-right: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0; padding: 38px 16px 14px 16px; margin: 0; border-radius: 0 6px 6px 0; font-family: monospace, sans-serif; font-size: 0.95em; color: #2d3748;">
+               I am interested in joining the Tsugama Laboratory at the University of Tokyo. My background is [describe your background]. Please identify scholarship, fellowship, or grant opportunities for which I may be eligible. Recommend the most suitable option and help me prepare a competitive application and research proposal based on its official guidelines.
+             </blockquote>
+           </div>
+           
+           <script>
+           function copyAiPrompt(btn) {
+             const text = document.getElementById('ai-prompt-text').innerText.trim();
+             navigator.clipboard.writeText(text).then(function() {
+               const originalText = btn.innerText;
+               btn.innerText = 'Copied!';
+               btn.style.background = '#38a169';
+               setTimeout(function() {
+                 btn.innerText = originalText;
+                 btn.style.background = '#2C6B37';
+               }, 2000);
+             });
+           }
+           </script>
+    
            <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 25px 0;">
      
            <!-- 5. Other Inquiries & Contact Details -->
