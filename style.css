@@ -513,12 +513,6 @@ body {
     width: 30px;
   }
 
-  h3 {
-    font-size: 140%;
-    padding: 15px 0 0 0px;
-    margin: 5px 0 8px 15px;
-  }
-
   a, a:hover {
     outline: none;
     text-decoration: underline;
