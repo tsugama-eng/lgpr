@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "12/01/2026",
+  "lastUpdate": "12/02/2026",
   "members": [
     {
       "name_en": "Daisuke Tsugama",
@@ -4932,6 +4932,13 @@
       "pic": "img/gexa.avif"
     },
     {
+      "item": "MCHO-OWL",
+      "category": "Tools & Platforms",
+      "description": "Fast RNA-seq quantification and variant calling with CHO-MVC and kallisto engines on the browser / RNA-seqのマッピングとバリアントコール用ブラウザアプリ",
+      "link": "http://park.itc.u-tokyo.ac.jp/lgpr/mcho-owl",
+      "pic": "img/mcho-owl.png"
+    },
+    {
       "item": "DEAR-OWL",
       "category": "Tools & Platforms",
       "description": "DESeq2-based and EdgeR-like gene differential expression analysis on the web browser / 遺伝子発現差分解析用ブラウザアプリ",
@@ -4944,6 +4951,13 @@
       "description": "Sequence motif enrichment analysis with five different algorithms on a web browser / 5個の異なるアルゴリズムで配列モチーフ出現頻度を評価できるブラウザアプリ",
       "link": "https://tsugama-eng.github.io/meam-owl/",
       "pic": "img/MEAM-OWL.png"
+    },
+    {
+      "item": "GOATER-OWL",
+      "category": "Tools & Platforms",
+      "description": "GO and any term enrichment analysis resources on the web browser / GOターム等の任意のタームのエンリッチメント解析のためのブラウザアプリ",
+      "link": "http://park.itc.u-tokyo.ac.jp/lgpr/goater-owl",
+      "pic": "img/goater-owl.png"
     },
     {
       "item": "SABE-OWL",
