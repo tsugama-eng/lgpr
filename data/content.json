@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "12/02/2026",
+  "lastUpdate": "12/03/2026",
   "members": [
     {
       "name_en": "Daisuke Tsugama",
@@ -4930,6 +4930,13 @@
       "description": "Database of RNA-seq-based gene expression in millet and other grass species 雑穀等の遺伝子発現データベース",
       "link": "https://gexa.anesc.u-tokyo.ac.jp/",
       "pic": "img/gexa.avif"
+    },
+    {
+      "item": "KINGS-OWL",
+      "category": "Tools & Platforms",
+      "description": "Gateway to the OWL browser apps for NGS data analyses / OWLシリーズブラウザアプリへのゲートウェイ",
+      "link": "https://tsugama-eng.github.io/kings-owl/",
+      "pic": "img/kings-owl.png"
     },
     {
       "item": "MCHO-OWL",
