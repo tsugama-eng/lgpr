@@ -2,6 +2,16 @@
   "lastUpdate": "12/03/2026",
   "news": [
     {
+      "id": "2026-12-02-Paper-1",
+      "date": "2026-12-02",
+      "category": "Paper",
+      "title": "Update in Papers",
+      "summary": "The following paper has been published! 以下の論文が公開されました。<br><strong>A class I KNOTTED1-like homeobox gene PgKN1A is a candidate for a gene regulating flowering time in pearl millet</strong><br><span style=\"color: #444;\">Kota Kambara, Shashi Kumar Gupta, Daisuke Tsugama</span><br><span style=\"color: #666; font-style: italic;\"></span> (2026). DOI: <a href=\"https://doi.org/10.64898/2026.11.30.770135\" target=\"_blank\">10.64898/2026.11.30.770135</a>",
+      "body_ja": "以下の論文が公開されました。<br><strong>A class I KNOTTED1-like homeobox gene PgKN1A is a candidate for a gene regulating flowering time in pearl millet</strong><br><span style=\"color: #444;\">Kota Kambara, Shashi Kumar Gupta, Daisuke Tsugama</span><br><span style=\"color: #666; font-style: italic;\"></span> (2026). DOI: <a href=\"https://doi.org/10.64898/2026.11.30.770135\" target=\"_blank\">10.64898/2026.11.30.770135</a>",
+      "body_en": "The following paper has been published!<br><strong>A class I KNOTTED1-like homeobox gene PgKN1A is a candidate for a gene regulating flowering time in pearl millet</strong><br><span style=\"color: #444;\">Kota Kambara, Shashi Kumar Gupta, Daisuke Tsugama</span><br><span style=\"color: #666; font-style: italic;\"></span> (2026). DOI: <a href=\"https://doi.org/10.64898/2026.11.30.770135\" target=\"_blank\">10.64898/2026.11.30.770135</a>",
+      "news_pic": ""
+    },
+    {
       "id": "2026-12-01-Paper-1",
       "date": "2026-12-01",
       "category": "Paper",
