@@ -1749,7 +1749,8 @@ Please also identify weaknesses, missing information, and points that reviewers 
         if(catLower.includes("paper")) badgeClass = "news-badge-papers";
         if(catLower.includes("people")) badgeClass = "news-badge-people";
         if(catLower.includes("event")) badgeClass = "news-badge-events";
-
+        if(catLower.includes("highlight")) badgeClass = "news-badge-highlights";
+        
         let summaryHtml = n.summary || "";
 
         // 行間をさらに詰めてコンパクトにしたタイムライン形式
