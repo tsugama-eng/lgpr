@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "12/04/2026",
+  "lastUpdate": "12/05/2026",
   "members": [
     {
       "name_en": "Daisuke Tsugama",
@@ -4980,6 +4980,13 @@
       "description": "Database of RNA-seq-based gene expression in millet and other grass species 雑穀等の遺伝子発現データベース",
       "link": "https://gexa.anesc.u-tokyo.ac.jp/",
       "pic": "img/gexa.avif"
+    },
+    {
+      "item": "CHUMA Repository",
+      "category": "Tools & Platforms",
+      "description": "Repository for command-line versions of the fast and scalable mapping algorithm CHUMA / 高速・軽量マッピングアルゴリズムCHUMAのCLI版のコードレポジトリ",
+      "link": "https://github.com/tsugama-eng/chuma",
+      "pic": "img/chuma.png"
     },
     {
       "item": "KINGS-OWL",
