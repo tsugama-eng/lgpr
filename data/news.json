@@ -1,6 +1,16 @@
 {
-  "lastUpdate": "12/04/2026",
+  "lastUpdate": "12/05/2026",
   "news": [
+    {
+      "id": "2026-12-03-Visitor-1",
+      "date": "2026-12-03",
+      "category": "Visitor",
+      "title": "Dr. Daisuke Urano's Visit / Daisuke Urano博士研究室訪問",
+      "summary": "Dr. Daisuke Urano visited our lab and gave a seminar / Daisuke Urano博士が当方を訪問してセミナーを行いました",
+      "body_ja": "Temasek Life Sciences Laboratory (シンガポール) のDaisuke Urano博士が当研究室を訪問して、生態調和農学機構の河鰭研・矢守研を見学し、「Toward Next-Generation Agriculture through the Integration of Biological, Nanotechnology, and Optical Technologies」というセミナーを行ってくださいました。セミナーではナノニードルによる物質送達技術や、分光法・カーボンナノファイバー等による生体内化合物分析などの先端技術をご紹介いただきました。ご興味の対象が私と似ているのが驚きでした。論文執筆法などについてもアドバイスいただき、非常に参考になりました。ありがとうございました。(写真を撮り忘れました。。)",
+      "body_en": "Dr. Daisuke Urano from Temasek Life Sciences Laboratory (Singapore) visited our laboratory, toured the Kawabata Lab and Yamori Lab at the Institute for Sustainable Agro-ecosystem Services, and gave a seminar titled \"Toward Next-Generation Agriculture through the Integration of Biological, Nanotechnology, and Optical Technologies\". In the seminar, he introduced cutting-edge technologies such as substance delivery using nanoneedles and in vivo compound analysis using spectroscopy and carbon nanofibers. I was surprised to find that his research interests are quite similar to mine. He also gave us advice on how to write papers and other topics, which was very helpful. Thank you very much. (We forgot to take a picture with Dr. Urano.)",
+      "news_pic": "urano2026.jpg"
+    },
     {
       "id": "2026-12-02-Paper-1",
       "date": "2026-12-02",
