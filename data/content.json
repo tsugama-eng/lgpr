@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "12/05/2026",
+  "lastUpdate": "12/06/2026",
   "members": [
     {
       "name_en": "Daisuke Tsugama",
@@ -288,6 +288,56 @@
     }
   ],
   "papers": [
+    {
+      "record_key": "published_papers|55605552",
+      "record_type": "published_papers",
+      "researcher_name": "Daisuke Tsugama",
+      "researcher_id": "tsugama",
+      "last_sync": "2026-12-06",
+      "rm:modified": "2026-12-04T23:57:56Z",
+      "@id": "https://api.researchmap.jp/tsugama/published_papers/55605552",
+      "@type": "published_papers",
+      "@reverse": "https://api.researchmap.jp/tsugama/published_papers",
+      "rm:id": "55605552",
+      "rm:user_id": "B000249238",
+      "display": "disclosed",
+      "major_achievement": "false",
+      "rm:creator_id": "B000249238",
+      "rm:creator_type": "myself",
+      "rm:created": "2026-12-04T23:57:56Z",
+      "rm:modifier_id": "B000249238",
+      "rm:modifier_type": "myself",
+      "paper_title.en": "Embryogenic callus induction and shoot regeneration in two cultivars of pearl millet",
+      "authors.en": "[{\"name\":\"Kota Kambara\"},{\"name\":\"Daisuke Tsugama\"}]",
+      "publisher.en": "openRxiv",
+      "publication_date": "2026-12-04",
+      "publication_name.en": "",
+      "volume": "",
+      "starting_page": "",
+      "ending_page": "",
+      "published_paper_type": "",
+      "rm:is_open_access": "false",
+      "identifiers.doi": "[\"10.64898/2026.12.02.770134\"]",
+      "identifiers.issn": "",
+      "see_also": "[{\"label\":\"doi\",\"@id\":\"https://doi.org/10.64898/2026.12.02.770134\",\"is_downloadable\":false},{\"@id\":\"https://syndication.highwire.org/content/doi/10.64898/2026.12.02.770134\",\"label\":\"url\",\"is_downloadable\":false}]",
+      "identifiers.orcid_put_cd": "",
+      "description.en": "Embryogenic callus induction and shoot regeneration are essential steps in developing callus-based plant transformation methods. In pearl millet ( Cenchrus americanus ; syn. Pennisetum glaucum (L.) R. Br.), immature zygotic embryos and shoot tips have been used as explants, but collecting and preparing these tissues can be labor-intensive. Mature seeds have also been used as explants and can simplify explant preparation in pearl millet. However, a protocol using intact mature seeds involved repeated callus transfers before shoot induction, increasing the time and labor involved in the tissue culture. In addition, it remains unclear which supplements in callus induction media promote embryogenic callus formation and subsequent shoot regeneration in pearl millet. To address these challenges, we compared 11 callus induction media using excised mature embryos of Tifleaf 3 and evaluated the selected media with excised mature embryos of ADR300 and intact mature seeds of both cultivars. Among the media tested, a medium containing copper sulfate, maize REGENERATION FACTOR1 peptide, and casamino acids showed the highest mean shoot regeneration efficiency (441.7%) for calli derived from excised mature embryos of Tifleaf 3. With this medium, mean shoot regeneration efficiencies were 216.7% for Tifleaf 3 intact mature seeds and 229.8% and 196.4% for ADR300 excised mature embryos and intact mature seeds, respectively. In both cultivars, embryogenic calli from either explant type produced shoots after a single subculture. These findings establish a less labor-intensive tissue culture system for two pearl millet cultivars and indicate the potential utility of copper sulfate during callus induction.",
+      "number": "",
+      "identifiers.e_issn": "",
+      "languages": "",
+      "is_international_journal": "",
+      "identifiers.pm_id": "",
+      "identifiers.pmc_id": "",
+      "referee": "",
+      "invited": "",
+      "identifiers.rm:research_project_id": "",
+      "paper_title.ja": "",
+      "authors.ja": "",
+      "published_paper_owner_roles": "",
+      "publication_name.ja": "",
+      "identifiers.scopus_id": "",
+      "identifiers.wos_id": ""
+    },
     {
       "record_key": "published_papers|55590321",
       "record_type": "published_papers",
@@ -5488,9 +5538,9 @@
         "Arabidopsis": 0,
         "Asparagus": 0,
         "Buckwheat": 0,
-        "Millet": 5,
+        "Millet": 6,
         "Rice": 1,
-        "total": 15
+        "total": 16
       }
     ],
     "wordCloud": [
@@ -5592,6 +5642,14 @@
         "period": "2024-",
         "keywords": [
           {
+            "text": "NGS",
+            "count": 7
+          },
+          {
+            "text": "System",
+            "count": 4
+          },
+          {
             "text": "Browser",
             "count": 2
           },
@@ -5602,10 +5660,6 @@
           {
             "text": "PCR",
             "count": 3
-          },
-          {
-            "text": "NGS",
-            "count": 6
           },
           {
             "text": "Transcription factor",
@@ -5630,10 +5684,6 @@
           {
             "text": "CRISPR",
             "count": 1
-          },
-          {
-            "text": "System",
-            "count": 3
           },
           {
             "text": "Tool",
