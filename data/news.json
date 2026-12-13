@@ -1,6 +1,16 @@
 {
-  "lastUpdate": "12/13/2026",
+  "lastUpdate": "12/14/2026",
   "news": [
+    {
+      "id": "2026-12-12-Paper-1",
+      "date": "2026-12-12",
+      "category": "Paper",
+      "title": "Update in Papers",
+      "summary": "The following paper has been published! 以下の論文が公開されました。<br><strong>KINGS-OWL: a browser-native suite for RNA-seq analysis and biological interpretation enabled by the lightweight sequence-mapping algorithm CHUMA</strong><br><span style=\"color: #444;\">Daisuke Tsugama, Kota Kambara, Sintho Wahyuning Ardie</span><br><span style=\"color: #666; font-style: italic;\"></span> (2026). DOI: <a href=\"https://doi.org/10.64898/2026.12.11.773238\" target=\"_blank\">10.64898/2026.12.11.773238</a>",
+      "body_ja": "以下の論文が公開されました。<br><strong>KINGS-OWL: a browser-native suite for RNA-seq analysis and biological interpretation enabled by the lightweight sequence-mapping algorithm CHUMA</strong><br><span style=\"color: #444;\">Daisuke Tsugama, Kota Kambara, Sintho Wahyuning Ardie</span><br><span style=\"color: #666; font-style: italic;\"></span> (2026). DOI: <a href=\"https://doi.org/10.64898/2026.12.11.773238\" target=\"_blank\">10.64898/2026.12.11.773238</a>",
+      "body_en": "The following paper has been published!<br><strong>KINGS-OWL: a browser-native suite for RNA-seq analysis and biological interpretation enabled by the lightweight sequence-mapping algorithm CHUMA</strong><br><span style=\"color: #444;\">Daisuke Tsugama, Kota Kambara, Sintho Wahyuning Ardie</span><br><span style=\"color: #666; font-style: italic;\"></span> (2026). DOI: <a href=\"https://doi.org/10.64898/2026.12.11.773238\" target=\"_blank\">10.64898/2026.12.11.773238</a>",
+      "news_pic": ""
+    },
     {
       "id": "2026-12-04-Paper-1",
       "date": "2026-12-04",
